@@ -496,7 +496,7 @@ a.fv-arch:focus-visible{outline:3px solid #f6d986;outline-offset:4px}
         <div class="fv-node" style="background:#f6b27a;box-shadow:0 0 18px 4px rgba(246,178,122,.8)"></div>
 
         <div class="fv-vig">
-          <svg data-round="tara" tabindex="0" role="button" viewBox="0 0 300 300" aria-label="Restricted file. Prima and Tara, each with a line running to one purple star inside a purple circle, with Tara's orange circle drawn around the whole mark">
+          <svg data-round="tara" tabindex="0" role="button" viewBox="0 0 300 300" aria-label="Declassified file. Prima and Tara, each with a line running to one purple star inside a purple circle, with Tara's orange circle drawn around the whole mark">
             <defs>
               <linearGradient id="tBg" x1="18" y1="18" x2="282" y2="282" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#44226f"/><stop offset=".48" stop-color="#2b1f3a"/><stop offset="1" stop-color="#7d4d22"/></linearGradient>
               <radialGradient id="tGlowP" cx="50%" cy="50%" r="50%"><stop offset="0" stop-color="#b78cff" stop-opacity=".5"/><stop offset="1" stop-color="#b78cff" stop-opacity="0"/></radialGradient>
@@ -548,7 +548,7 @@ a.fv-arch:focus-visible{outline:3px solid #f6d986;outline-offset:4px}
         </div>
 
         <div class="fv-card fv-tara">
-          <div class="fv-meta"><div style="color:#f6b27a">BRAND NEW SERIES</div><div style="color:#b09a86">WHERE IT LANDS</div></div>
+          <div class="fv-meta"><div style="color:#f6b27a">NEW SERIES · JANUARY 2027</div><div style="color:#b09a86">WHERE IT LANDS</div></div>
           <h2>Tara Volta</h2>
           <div class="fv-tags">
             <span class="fv-pill peach">AGES 12 TO 15</span>
@@ -568,7 +568,8 @@ a.fv-arch:focus-visible{outline:3px solid #f6d986;outline-offset:4px}
               <span class="gr">one famous great granny</span>
             </div>
           </div>
-          <button class="fv-open" type="button" data-round="tara">Open restricted file</button>
+<div class="fv-spines" style="margin-top:16px"><button class="fv-book" data-book="tara1" style="background:linear-gradient(100deg,#f6b27a,#b06a3a);border-color:rgba(251,224,192,.7)" aria-label="Choice, open details"><span style="color:#2a1606">CHOICE</span></button><button class="fv-book" data-book="tara2" style="background:linear-gradient(100deg,#f6b27a,#b06a3a);border-color:rgba(251,224,192,.7)" aria-label="Seal, open details"><span style="color:#2a1606">SEAL</span></button><button class="fv-book" data-book="tara3" style="background:linear-gradient(100deg,#f6b27a,#b06a3a);border-color:rgba(251,224,192,.7)" aria-label="Didn't Make, open details"><span style="color:#2a1606">DIDN'T MAKE</span></button><div style="flex:1;padding-left:8px;min-width:140px"><div style="font-size:16px"><strong style="color:#f6b27a">Three books</strong>, pre-order now</div><div style="font-size:14.5px;color:#f8c79b;line-height:1.5">From 26 January 2027</div></div></div>
+          <button class="fv-open" type="button" data-round="tara">Open the declassified file</button>
         </div>
       </div>
     </div>
@@ -648,6 +649,18 @@ a.fv-arch:focus-visible{outline:3px solid #f6d986;outline-offset:4px}
   };
 
   var BOOKS = {
+    tara1:{s:'Tara Volta',c:'p',img:'fv-tara1.webp',buy:'https://amzn.eu/d/04EMSafN',cta:'Pre-order the book',
+      t:'Tara Volta and the C.H.O.I.C.E. to Go',
+      b:'A new school, a new rulebook and a choice that has only just begun. Tara enrols at the Choice Institute, an old tram works turned school, and discovers that choosing well is a great deal harder than the motto makes it sound. Out 26 January 2027.',
+      pics:[['door','The Institute','An old tram works turned school'],['crystal','Blue magic','Real, and riskier than anyone admits'],['stone','The motto','Observe, consider, choose, build, belong']]},
+    tara2:{s:'Tara Volta',c:'p',img:'fv-tara2.webp',buy:'https://amzn.eu/d/08oPaprf',cta:'Pre-order the book',
+      t:'Tara Volta and the Unfinished Seal',
+      b:'Something sealed is no longer staying sealed. Tara is back at Choice for her second year, and this time she cannot wait for the adults to fix it. Out 23 February 2027.',
+      pics:[['wall','The hall','A stone hall with a clock'],['stone','The seal','Never quite finished'],['crystal','The glow','Magic that will not stay put']]},
+    tara3:{s:'Tara Volta',c:'p',img:'fv-tara3.webp',buy:'https://amzn.eu/d/0g7nMUQD',cta:'Pre-order the book',
+      t:"Tara Volta and the Choice She Didn't Make",
+      b:'Some choices are taken out of your hands. Everything Tara has been taught comes down to one moment. Out 23 March 2027.',
+      pics:[['door','The corridor','Where the hardest talk happens'],['cert','The record','A choice someone else made'],['crystal','The light','What is left at the end']]},
     relic:{s:'Prima Volta',c:'p',img:'fv-relic.webp',buy:'https://mybook.to/4KHy4o6',cta:'Buy the book',
       t:'Prima Volta and the Relic That Refused to Die',
       b:'A relic that refuses to die, and a case file the Arcane Inquest Office cannot leave alone. Older teens and adults, in an industrial-age world where magic has its hands on the evidence.',
@@ -737,10 +750,10 @@ a.fv-arch:focus-visible{outline:3px solid #f6d986;outline-offset:4px}
   function openSecret(){
     show(
       '<div class="fv-secret">'+
-        '<div class="stamp">TOP SECRET<br>ARCANE INQUEST OFFICE ONLY</div>'+
+        '<div class="stamp" style="color:#7fe0a0;border-color:#7fe0a0">DECLASSIFIED<br>ARCANE INQUEST OFFICE</div>'+
         '<h3 id="fvTitle">Tara Volta</h3>'+
-        '<p>This file is closed to the public. Ages 12 to 15, set in the present day at an institute called C.H.O.I.C.E. The Inquest does not discuss it, and the people inside it are not asking for permission.</p>'+
-        '<p style="font-size:16px;margin-top:18px">Access: <span class="red">redacted</span> &middot; Opens next year</p>'+
+        '<p>The file is open. Ages 12 to 15, set in the present day at an institute called C.H.O.I.C.E., where Prima\'s great-granddaughter is about to learn that choosing well is harder than the motto makes it sound.</p>'+
+        '<p style="font-size:16px;margin-top:18px">Three books &middot; out from 26 January 2027</p>'+'<div class="fv-buy-row"><a class="fv-buy p" href="tara-volta.html">Visit Tara Volta</a></div>'+
       '</div>'
     );
   }

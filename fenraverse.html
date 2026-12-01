@@ -205,10 +205,10 @@ a.fv-arch:focus-visible{outline:3px solid #f6d986;outline-offset:4px}
 }
 
 /* ---- popup ---- */
-.fv-modal{position:fixed;inset:0;display:none;align-items:center;justify-content:center;z-index:60;padding:16px;background:rgba(3,2,8,.82);backdrop-filter:blur(4px)}
+.fv-modal{position:fixed;inset:0;display:none;align-items:center;justify-content:center;z-index:300;padding:16px;background:rgba(3,2,8,.82);backdrop-filter:blur(4px)}
 .fv-modal.open{display:flex;animation:fvFade .3s ease}
 @keyframes fvFade{from{opacity:0}to{opacity:1}}
-.fv-panel{position:relative;max-width:760px;width:100%;max-height:92vh;overflow:auto;padding:30px 26px 24px;border-radius:18px;
+.fv-panel{position:relative;max-width:760px;width:100%;max-height:88vh;max-height:88dvh;overflow:auto;padding:30px 26px 24px;border-radius:18px;
   background:linear-gradient(180deg,#171029,#0b0716);border:1px solid rgba(165,107,255,.28);box-shadow:0 30px 80px rgba(0,0,0,.6);
   font-family:'Cormorant Garamond',Georgia,serif;color:#ece4d4}
 .fv-close{position:absolute;top:8px;right:12px;background:none;border:none;color:#b9abd6;font-size:32px;cursor:pointer;line-height:1;width:44px;height:44px}
@@ -251,7 +251,8 @@ a.fv-arch:focus-visible{outline:3px solid #f6d986;outline-offset:4px}
 @media(max-width:960px){
   .fv-spine{padding-left:0}
   .fv-family,.fv-thread{display:none}
-  .fv-era{height:auto;margin-top:22px;display:flex;justify-content:center}
+  .fv-era{height:auto;margin-top:70px;display:flex;justify-content:center}
+  .fv-era.first{margin-top:0}
   .fv-era .tag{position:static;transform:none}
   .fv-row{flex-direction:column;align-items:center;gap:18px;margin-top:10px}
   .fv-node{display:none}
@@ -568,7 +569,7 @@ a.fv-arch:focus-visible{outline:3px solid #f6d986;outline-offset:4px}
               <span class="gr">one famous great granny</span>
             </div>
           </div>
-<div class="fv-spines" style="margin-top:16px"><button class="fv-book" data-book="tara1" style="background:linear-gradient(100deg,#f6b27a,#b06a3a);border-color:rgba(251,224,192,.7)" aria-label="Choice, open details"><span style="color:#2a1606">CHOICE</span></button><button class="fv-book" data-book="tara2" style="background:linear-gradient(100deg,#f6b27a,#b06a3a);border-color:rgba(251,224,192,.7)" aria-label="Seal, open details"><span style="color:#2a1606">SEAL</span></button><button class="fv-book" data-book="tara3" style="background:linear-gradient(100deg,#f6b27a,#b06a3a);border-color:rgba(251,224,192,.7)" aria-label="Didn't Make, open details"><span style="color:#2a1606">DIDN'T MAKE</span></button><div style="flex:1;padding-left:8px;min-width:140px"><div style="font-size:16px"><strong style="color:#f6b27a">Three books</strong>, pre-order now</div><div style="font-size:14.5px;color:#f8c79b;line-height:1.5">From 26 January 2027</div></div></div>
+<div class="fv-spines" style="margin-top:16px"><button class="fv-book" data-book="tara1" style="background:linear-gradient(100deg,#9a5526,#5c2f12);border-color:rgba(246,178,122,.85)" aria-label="Choice, open details"><span style="color:#ffe6cc">CHOICE</span></button><button class="fv-book" data-book="tara2" style="background:linear-gradient(100deg,#9a5526,#5c2f12);border-color:rgba(246,178,122,.85)" aria-label="Seal, open details"><span style="color:#ffe6cc">SEAL</span></button><button class="fv-book" data-book="tara3" style="background:linear-gradient(100deg,#9a5526,#5c2f12);border-color:rgba(246,178,122,.85)" aria-label="Didn't Make, open details"><span style="color:#ffe6cc;font-size:9.5px;letter-spacing:1px">DIDN'T MAKE</span></button><div style="flex:1;padding-left:8px;min-width:140px"><div style="font-size:16px"><strong style="color:#f6b27a">Three books</strong>, pre-order now</div><div style="font-size:14.5px;color:#f8c79b;line-height:1.5">From 26 January 2027</div></div></div>
           <button class="fv-open" type="button" data-round="tara">Open the declassified file</button>
         </div>
       </div>

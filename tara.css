@@ -118,3 +118,21 @@ color:var(--t-ink);
 .cast-frame.video-playing .cast-video{opacity:1}
 .cast-video.finished{opacity:0}
 .cast-video.gone{display:none}
+
+/* Dark version (Dec 2026): matches the rest of the site. Navy night with Tara's warm amber accents. */
+.tara-page{
+--t-bg:#070a1c;--t-panel:#0f1530;--t-ink:#eef1ff;--t-muted:#aab4d4;--t-blue:#8fb0ff;--t-line:rgba(150,170,255,.16);
+background:radial-gradient(circle at 12% 8%,rgba(233,168,69,.10),transparent 30rem),radial-gradient(circle at 90% 30%,rgba(90,110,240,.16),transparent 34rem),linear-gradient(180deg,#080b1d,#060918 55%,#070a1c)!important;
+color:var(--t-ink);
+}
+.tara-page .button.ghost{color:var(--t-ink);border-color:rgba(170,185,255,.35);background:rgba(255,255,255,.05)}
+.tara-page .button.ghost:hover{background:rgba(255,255,255,.10)}
+.tara-page .intro-panel,.tara-page .quote-panel,.tara-page .character-card,.tara-page .book-card{background:linear-gradient(180deg,#111836,#0c1229);border-color:var(--t-line);box-shadow:0 18px 44px rgba(0,0,0,.45)}
+.tara-hero{border-color:var(--t-line);box-shadow:0 24px 60px rgba(0,0,0,.55)}
+.cast-frame{border-color:var(--t-line);box-shadow:0 14px 34px rgba(0,0,0,.45)}
+.tara-page .character-badge{color:#f1c46a;border-color:rgba(241,196,106,.4)}
+.tara-page .book-number{color:#f1c46a}
+.tara-page .book-body strong{color:#f4cf7e}
+.tara-page footer{color:#8d97b8;border-top-color:var(--t-line)}
+.tara-page .footer-links a{color:#aab4d4}
+.tara-page .footer-links a:hover{color:#fff}

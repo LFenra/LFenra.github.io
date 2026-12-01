@@ -72,19 +72,35 @@
 }
 .world-kelp .world-copy,.world-prima .world-copy { z-index:3; }
 .world-kelp::after,.world-prima::after { z-index:2; }
+/* Tara Volta card: same video-then-still behaviour as the other two worlds.
+   The clip and its end-frame still are on black, so both are blended onto a cool navy glow. */
+.world-tara{background:radial-gradient(ellipse 60% 50% at 50% 40%,rgba(80,100,240,.30),transparent 70%),#03051a!important}
+.tara-intro-video{position:absolute;inset:0;z-index:1;width:100%;height:100%;object-fit:cover;object-position:center top;background:transparent}
+.world-tara .world-art{position:absolute;inset:0;width:100%;height:100%;object-fit:cover!important;object-position:center top!important;background:transparent!important;transition:opacity .35s ease}
+.world-tara.video-playing .world-art{opacity:0}
+.tara-intro-video.tara-intro-finished{display:none}
+.world-tara .world-copy{z-index:3}
+.world-tara::after{z-index:2}
+.world-tara .world-label{color:#ffd58a}
+.world-tara .enter{background:linear-gradient(135deg,#ffd58a,#e9a845)}
+body.home-page .world-tara::before{display:none}
+.worlds{grid-template-columns:repeat(3,minmax(0,1fr))}
+@media(min-width:1101px){.world-copy h2{font-size:clamp(40px,4vw,54px)}.world-copy{padding:30px}}
+@media(max-width:1100px){.worlds{grid-template-columns:1fr 1fr}.world-tara{grid-column:1/-1}.world-tara .tara-intro-video,.world-tara .world-art{object-fit:contain!important;object-position:center center!important}}
+@media(max-width:960px){.worlds{grid-template-columns:1fr}}
 </style>
 </head>
 <body class="home-page">
 <header class="site-header" data-mobile-menu>
   <a class="brand" href="index.html" aria-label="L. Fenra home"><img class="brand-logo" src="site-logo.webp" alt="L. Fenra"></a>
   <button class="menu-toggle" type="button" aria-label="Open menu" aria-expanded="false"><span></span><span></span><span></span></button>
-  <nav class="site-nav" aria-label="Main navigation"><a class="current" href="index.html">Home</a><a href="kelp-redder.html">Kelp Redder</a><a href="prima-volta.html">Prima Volta</a><a href="fenraverse.html">Fenraverse</a><a href="#series">Books</a><a href="#about">About</a><a href="#contact">Contact</a></nav>
+  <nav class="site-nav" aria-label="Main navigation"><a class="current" href="index.html">Home</a><a href="kelp-redder.html">Kelp Redder</a><a href="prima-volta.html">Prima Volta</a><a href="tara-volta.html">Tara Volta</a><a href="fenraverse.html">Fenraverse</a><a href="#series">Books</a><a href="#about">About</a><a href="#contact">Contact</a></nav>
 </header>
 <main>
   <section class="page-shell home-hero">
-    <p class="eyebrow">TWO WORLDS BY L. FENRA</p>
+    <p class="eyebrow">Three worlds by L. Fenra</p>
     <h1 class="display-title">Which world do you want to enter?</h1>
-    <p class="intro">Choose the fast, funny magical adventures of Kelp Redder or the darker arcane mysteries of Prima Volta.</p>
+    <p class="intro">Choose the fast, funny magical adventures of Kelp Redder, the darker arcane mysteries of Prima Volta or the school, secrets and difficult choices of Tara Volta.</p>
   </section>
 
   <section class="page-shell worlds" id="series" aria-label="Choose a series">
@@ -103,6 +119,14 @@
       </video>
       <div class="world-copy"><span class="world-label">FANTASY MYSTERY SERIES</span><h2>Prima Volta</h2><p>Impossible crimes, ancient magic, dangerous relics and an investigator who would prefer the evidence to behave itself.</p><span class="enter">Enter Prima Volta</span></div>
     </a>
+
+    <a class="world-card world-tara video-playing" href="tara-volta.html">
+      <img class="world-art" src="landing-tara-still.webp" alt="Tara Volta with blue magic in her hand">
+      <video class="tara-intro-video" data-tara-intro autoplay muted playsinline preload="auto" aria-hidden="true">
+        <source src="landing-tara-intro.mp4" type="video/mp4">
+      </video>
+      <div class="world-copy"><span class="world-label">FANTASY ADVENTURE SERIES</span><h2>Tara Volta</h2><p>A school built in an old tram works, dangerous magic and choices that cannot be taken back.</p><span class="enter">Enter Tara Volta</span></div>
+    </a>
   </section>
 
   <section class="page-shell fv-band" aria-label="The Fenraverse">
@@ -117,7 +141,7 @@
           <i class="line2" aria-hidden="true"></i>
           <span><i style="background:#f6b27a"></i>PRESENT DAY</span>
         </div>
-        <p>Kelp Redder and Prima Volta share one world, three eras and one long story about the choices people were never given. See how the books connect, with no spoilers anywhere.</p>
+        <p>Kelp Redder, Prima Volta and Tara Volta share one world, three eras and one long story about the choices people were never given. See how the books connect, with no spoilers anywhere.</p>
         <span class="button gold">See how it all fits together</span>
       </div>
       <div class="fv-band-art" aria-hidden="true">
@@ -167,12 +191,13 @@
     </nav>
   </section>
 </main>
-<footer style="flex-wrap:wrap"><span>© 2026 L. Fenra</span><div class="footer-links"><a href="index.html">Home</a><a href="kelp-redder.html">Kelp Redder</a><a href="prima-volta.html">Prima Volta</a><a href="fenraverse.html">Fenraverse</a><a href="#series">Books</a><a href="#about">About</a><a href="#contact">Contact</a></div></footer>
+<footer style="flex-wrap:wrap"><span>© 2026 L. Fenra</span><div class="footer-links"><a href="index.html">Home</a><a href="kelp-redder.html">Kelp Redder</a><a href="prima-volta.html">Prima Volta</a><a href="tara-volta.html">Tara Volta</a><a href="fenraverse.html">Fenraverse</a><a href="#series">Books</a><a href="#about">About</a><a href="#contact">Contact</a></div></footer>
 <script>
 (function(){const header=document.querySelector('[data-mobile-menu]');if(!header)return;const button=header.querySelector('.menu-toggle');const nav=header.querySelector('.site-nav');button.addEventListener('click',()=>{const open=header.classList.toggle('menu-open');button.setAttribute('aria-expanded',open?'true':'false')});nav.querySelectorAll('a').forEach(a=>a.addEventListener('click',()=>{header.classList.remove('menu-open');button.setAttribute('aria-expanded','false')}));document.addEventListener('click',e=>{if(!header.contains(e.target)){header.classList.remove('menu-open');button.setAttribute('aria-expanded','false')}})})();
 (function(){const video=document.querySelector('[data-kelp-intro]');if(!video)return;const card=video.closest('.world-card');const finish=()=>{video.classList.add('kelp-intro-finished');if(card)card.classList.remove('video-playing')};video.addEventListener('ended',finish,{once:true});video.addEventListener('error',finish,{once:true});const play=video.play();if(play&&typeof play.catch==='function')play.catch(finish)})();
 (function(){const video=document.querySelector('[data-prima-intro]');if(!video)return;const card=video.closest('.world-card');const finish=()=>{video.classList.add('prima-intro-finished');if(card)card.classList.remove('video-playing')};video.addEventListener('ended',finish,{once:true});video.addEventListener('error',finish,{once:true});const play=video.play();if(play&&typeof play.catch==='function')play.catch(finish)})();
 </script>
-<script data-goatcounter="https://lfenra.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
+<script data-goatcounter="https://lfenra.goatcounter.com/count" async src="//gc.zgo.at/count.js">(function(){const video=document.querySelector('[data-tara-intro]');if(!video)return;const card=video.closest('.world-card');const finish=()=>{video.classList.add('tara-intro-finished');if(card)card.classList.remove('video-playing')};video.addEventListener('ended',finish,{once:true});video.addEventListener('error',finish,{once:true});const src=video.querySelector('source');if(src)src.addEventListener('error',finish,{once:true});const play=video.play();if(play&&typeof play.catch==='function')play.catch(finish)})();
+</script>
 </body>
 </html>

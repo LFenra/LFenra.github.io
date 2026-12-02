@@ -44,3 +44,9 @@ body.home-page .world-prima .world-art{
   object-position:center center !important;
   background:transparent !important;
 }
+
+/* Keep Buy buttons in line across book cards */
+.kelp-page .book-card,.prima-page .book-card{display:flex;flex-direction:column}
+.kelp-page .book-body,.prima-page .book-body{display:flex;flex-direction:column;flex:1}
+.kelp-page .book-body .button,.prima-page .book-body .button{margin-top:auto;align-self:stretch}
+.kelp-page .book-body p:last-of-type,.prima-page .book-body p:last-of-type{margin-bottom:18px}

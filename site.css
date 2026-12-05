@@ -20,7 +20,7 @@ body.home-page .world-card{
 }
 body.home-page .world-kelp::before,
 body.home-page .world-prima::before{
-  content:"";
+  content:none;
   position:absolute;
   inset:-24px;
   z-index:0;
@@ -40,9 +40,9 @@ body.home-page .world-prima::before{
 body.home-page .world-kelp .world-art,
 body.home-page .world-prima .world-art{
   z-index:1;
-  object-fit:contain !important;
-  object-position:center center !important;
-  background:transparent !important;
+  object-fit:cover !important;
+  object-position:center top !important;
+  background:#000 !important;
 }
 
 /* Keep Buy buttons in line across book cards */

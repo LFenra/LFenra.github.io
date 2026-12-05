@@ -106,7 +106,7 @@ body.home-page .world-tara::before{display:none}
   <section class="page-shell worlds" id="series" aria-label="Choose a series">
     <a class="world-card world-kelp video-playing" href="kelp-redder.html">
       <img class="world-art" src="landing-kelp-magic-v4.webp?v=3" alt="Kelp Redder casting blue-green magic">
-      <video class="kelp-intro-video" data-kelp-intro autoplay muted playsinline preload="auto" aria-hidden="true">
+      <video class="kelp-intro-video" data-kelp-intro muted playsinline preload="auto" aria-hidden="true">
         <source src="landing-kelp-intro.mp4?v=3" type="video/mp4">
       </video>
       <div class="world-copy"><span class="world-label">FUNNY FANTASY FOR AGES 8 TO 11</span><h2>Kelp Redder</h2><p>Magic, technology, goblins, Mugwaps, friendship and a remarkable number of terrible ideas.</p><span class="enter">Enter Kelp Redder</span></div>
@@ -114,15 +114,15 @@ body.home-page .world-tara::before{display:none}
 
     <a class="world-card world-prima video-playing" href="prima-volta.html">
       <img class="world-art" src="landing-prima-video-final.webp?v=3" alt="Prima Volta surrounded by purple magic">
-      <video class="prima-intro-video" data-prima-intro autoplay muted playsinline preload="auto" aria-hidden="true">
-        <source src="landing-prima-intro.mp4?v=3" type="video/mp4">
+      <video class="prima-intro-video" data-prima-intro muted playsinline preload="auto" aria-hidden="true">
+        <source src="landing-prima-intro.mp4?v=4" type="video/mp4">
       </video>
       <div class="world-copy"><span class="world-label">FANTASY MYSTERY SERIES</span><h2>Prima Volta</h2><p>Impossible crimes, ancient magic, dangerous relics and an investigator who would prefer the evidence to behave itself.</p><span class="enter">Enter Prima Volta</span></div>
     </a>
 
     <a class="world-card world-tara video-playing" href="tara-volta.html">
       <img class="world-art" src="landing-tara-still.webp" alt="Tara Volta with blue magic in her hand">
-      <video class="tara-intro-video" data-tara-intro autoplay muted playsinline preload="auto" aria-hidden="true">
+      <video class="tara-intro-video" data-tara-intro muted playsinline preload="auto" aria-hidden="true">
         <source src="landing-tara-intro.mp4" type="video/mp4">
       </video>
       <div class="world-copy"><span class="world-label">FANTASY ADVENTURE SERIES</span><h2>Tara Volta</h2><p>A school built in an old tram works, dangerous magic and choices that cannot be taken back.</p><span class="enter">Enter Tara Volta</span></div>
@@ -193,11 +193,22 @@ body.home-page .world-tara::before{display:none}
 </main>
 <footer style="flex-wrap:wrap"><span>© 2026 L. Fenra</span><div class="footer-links"><a href="index.html">Home</a><a href="kelp-redder.html">Kelp Redder</a><a href="prima-volta.html">Prima Volta</a><a href="tara-volta.html">Tara Volta</a><a href="fenraverse.html">Fenraverse</a><a href="#series">Books</a><a href="#about">About</a><a href="#contact">Contact</a></div></footer>
 <script>
+/* Start the three intro films so they all finish at the same moment. */
+(function(){const list=[];let started=false;
+function go(){if(started)return;started=true;const durs=list.map(o=>isFinite(o.v.duration)?o.v.duration:0);const max=Math.max.apply(null,durs);
+list.forEach((o,i)=>{const wait=Math.max(0,(max-durs[i])*1000);setTimeout(()=>{const p=o.v.play();if(p&&typeof p.catch==='function')p.catch(o.f)},wait)})}
+window.fvSync=function(v,f){list.push({v:v,f:f});
+const ready=()=>{if(list.length===3&&list.every(o=>o.v.readyState>=1))go()};
+if(v.readyState>=1)ready();else v.addEventListener('loadedmetadata',ready,{once:true});
+setTimeout(go,2500)}})();
+</script>
+<script>
 (function(){const header=document.querySelector('[data-mobile-menu]');if(!header)return;const button=header.querySelector('.menu-toggle');const nav=header.querySelector('.site-nav');button.addEventListener('click',()=>{const open=header.classList.toggle('menu-open');button.setAttribute('aria-expanded',open?'true':'false')});nav.querySelectorAll('a').forEach(a=>a.addEventListener('click',()=>{header.classList.remove('menu-open');button.setAttribute('aria-expanded','false')}));document.addEventListener('click',e=>{if(!header.contains(e.target)){header.classList.remove('menu-open');button.setAttribute('aria-expanded','false')}})})();
-(function(){const video=document.querySelector('[data-kelp-intro]');if(!video)return;const card=video.closest('.world-card');const finish=()=>{video.classList.add('kelp-intro-finished');if(card)card.classList.remove('video-playing')};video.addEventListener('ended',finish,{once:true});video.addEventListener('error',finish,{once:true});const play=video.play();if(play&&typeof play.catch==='function')play.catch(finish)})();
-(function(){const video=document.querySelector('[data-prima-intro]');if(!video)return;const card=video.closest('.world-card');const finish=()=>{video.classList.add('prima-intro-finished');if(card)card.classList.remove('video-playing')};video.addEventListener('ended',finish,{once:true});video.addEventListener('error',finish,{once:true});const play=video.play();if(play&&typeof play.catch==='function')play.catch(finish)})();
+(function(){const video=document.querySelector('[data-kelp-intro]');if(!video)return;const card=video.closest('.world-card');const finish=()=>{video.classList.add('kelp-intro-finished');if(card)card.classList.remove('video-playing')};video.addEventListener('ended',finish,{once:true});video.addEventListener('error',finish,{once:true});window.fvSync(video,finish)})();
+(function(){const video=document.querySelector('[data-prima-intro]');if(!video)return;const card=video.closest('.world-card');const finish=()=>{video.classList.add('prima-intro-finished');if(card)card.classList.remove('video-playing')};video.addEventListener('ended',finish,{once:true});video.addEventListener('error',finish,{once:true});window.fvSync(video,finish)})();
 </script>
-<script data-goatcounter="https://lfenra.goatcounter.com/count" async src="//gc.zgo.at/count.js">(function(){const video=document.querySelector('[data-tara-intro]');if(!video)return;const card=video.closest('.world-card');const finish=()=>{video.classList.add('tara-intro-finished');if(card)card.classList.remove('video-playing')};video.addEventListener('ended',finish,{once:true});video.addEventListener('error',finish,{once:true});const src=video.querySelector('source');if(src)src.addEventListener('error',finish,{once:true});const play=video.play();if(play&&typeof play.catch==='function')play.catch(finish)})();
+<script>(function(){const video=document.querySelector('[data-tara-intro]');if(!video)return;const card=video.closest('.world-card');const finish=()=>{video.classList.add('tara-intro-finished');if(card)card.classList.remove('video-playing')};video.addEventListener('ended',finish,{once:true});video.addEventListener('error',finish,{once:true});const src=video.querySelector('source');if(src)src.addEventListener('error',finish,{once:true});window.fvSync(video,finish)})();
 </script>
+<script data-goatcounter="https://lfenra.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
 </body>
 </html>

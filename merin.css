@@ -1,0 +1,23 @@
+/* Merin Stal: deep teal and silver */
+.merin-page{--gold2:#bfe3e6}
+.merin-page .eyebrow{color:#7fd6d0}
+.merin-hero{min-height:440px !important;background:radial-gradient(circle at 78% 30%,rgba(40,170,170,.30),transparent 26rem),radial-gradient(circle at 15% 90%,rgba(120,150,170,.18),transparent 22rem),linear-gradient(135deg,#061417,#0a1c22 55%,#071014) !important;border-color:rgba(150,220,220,.22) !important}
+.merin-hero::before{background-image:radial-gradient(circle,rgba(190,235,235,.55) 0 1px,transparent 1.4px) !important}
+.merin-hero .prima-hero-copy{width:100% !important;max-width:820px}
+.merin-hero h1 span{color:#cfeff0}
+.merin-page .button.gold{background:linear-gradient(135deg,#dff4f4,#8fcfd0);color:#062126}
+.merin-page .button.gold.disabled{opacity:.75;cursor:default;pointer-events:none}
+.merin-page .character-badge{color:#9fe3dd;border-color:rgba(159,227,221,.4)}
+.merin-page .quote-panel{border-color:rgba(150,220,220,.25)}
+.merin-team{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:16px}
+.merin-person{border:1px solid rgba(150,220,220,.18);border-radius:22px;padding:22px 20px;background:linear-gradient(180deg,#0c1a1f,#081215)}
+.merin-person h3{margin:12px 0 8px;font:500 24px/1.15 Georgia,"Times New Roman",serif;color:#e6f6f6}
+.merin-person p{margin:0;color:#b9c9cc;line-height:1.55}
+.merin-books{grid-template-columns:repeat(3,minmax(0,1fr)) !important}
+.merin-cover{aspect-ratio:2/3;border-radius:16px;margin:18px 18px 0;display:flex;flex-direction:column;justify-content:space-between;align-items:center;text-align:center;padding:26px 18px;background:radial-gradient(circle at 50% 30%,rgba(60,180,180,.28),transparent 70%),linear-gradient(180deg,#0b2228,#061114);border:1px solid rgba(190,235,235,.25);color:#dff4f4}
+.merin-cover small{letter-spacing:.2em;font-size:11px;color:#8fd3cf}
+.merin-cover strong{font:500 28px/1.15 Georgia,"Times New Roman",serif}
+.merin-cover span{letter-spacing:.3em;font-size:13px;color:#cfeff0}
+@media(max-width:1100px){.merin-team{grid-template-columns:repeat(2,minmax(0,1fr))}.merin-books{grid-template-columns:repeat(2,minmax(0,1fr)) !important}}
+@media(max-width:720px){.merin-team,.merin-books{grid-template-columns:1fr !important}.merin-hero{min-height:380px !important;align-items:flex-end}}
+.merin-page .book-number{color:#7fd6d0}

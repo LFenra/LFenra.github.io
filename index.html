@@ -86,7 +86,7 @@
 body.home-page .world-tara::before{display:none}
 .worlds{grid-template-columns:repeat(3,minmax(0,1fr))}
 @media(min-width:1101px){.world-copy h2{font-size:clamp(40px,4vw,54px)}.world-copy{padding:30px}}
-@media(max-width:1100px){.worlds{grid-template-columns:1fr 1fr}.world-tara{grid-column:1/-1}.world-tara .tara-intro-video,.world-tara .world-art{object-fit:contain!important;object-position:center center!important}}
+@media(max-width:1100px){.worlds{grid-template-columns:1fr 1fr}.world-prima{grid-column:1/-1}.world-prima .prima-intro-video,.world-prima .world-art{object-fit:contain!important;object-position:center center!important}}
 @media(max-width:960px){.worlds{grid-template-columns:1fr}}
 </style>
 </head>
@@ -94,13 +94,13 @@ body.home-page .world-tara::before{display:none}
 <header class="site-header" data-mobile-menu>
   <a class="brand" href="index.html" aria-label="L. Fenra home"><img class="brand-logo" src="site-logo.webp" alt="L. Fenra"></a>
   <button class="menu-toggle" type="button" aria-label="Open menu" aria-expanded="false"><span></span><span></span><span></span></button>
-  <nav class="site-nav" aria-label="Main navigation"><a class="current" href="index.html">Home</a><a href="kelp-redder.html">Kelp Redder</a><a href="prima-volta.html">Prima Volta</a><a href="tara-volta.html">Tara Volta</a><a href="fenraverse.html">Fenraverse</a><a href="#series">Books</a><a href="#about">About</a><a href="#contact">Contact</a></nav>
+  <nav class="site-nav" aria-label="Main navigation"><a class="current" href="index.html">Home</a><a href="kelp-redder.html">Kelp Redder</a><a href="tara-volta.html">Tara Volta</a><a href="prima-volta.html">Prima Volta</a><a href="fenraverse.html">Fenraverse</a><a href="#series">Books</a><a href="#about">About</a><a href="#contact">Contact</a></nav>
 </header>
 <main>
   <section class="page-shell home-hero">
     <p class="eyebrow">Three worlds by L. Fenra</p>
     <h1 class="display-title">Which world do you want to enter?</h1>
-    <p class="intro">Choose the fast, funny magical adventures of Kelp Redder, the darker arcane mysteries of Prima Volta or the school, secrets and difficult choices of Tara Volta.</p>
+    <p class="intro">Choose the fast, funny magical adventures of Kelp Redder, the school, secrets and difficult choices of Tara Volta, or the darker arcane mysteries of Prima Volta.</p>
   </section>
 
   <section class="page-shell worlds" id="series" aria-label="Choose a series">
@@ -109,15 +109,7 @@ body.home-page .world-tara::before{display:none}
       <video class="kelp-intro-video" data-kelp-intro muted playsinline preload="auto" aria-hidden="true">
         <source src="landing-kelp-intro.mp4?v=5" type="video/mp4">
       </video>
-      <div class="world-copy"><span class="world-label">FUNNY FANTASY FOR AGES 8 TO 11</span><h2>Kelp Redder</h2><p>Magic, technology, goblins, Mugwaps, friendship and a remarkable number of terrible ideas.</p><span class="enter">Enter Kelp Redder</span></div>
-    </a>
-
-    <a class="world-card world-prima video-playing" href="prima-volta.html">
-      <img class="world-art" src="landing-prima-video-final.webp?v=3" alt="Prima Volta surrounded by purple magic">
-      <video class="prima-intro-video" data-prima-intro muted playsinline preload="auto" aria-hidden="true">
-        <source src="landing-prima-intro.mp4?v=4" type="video/mp4">
-      </video>
-      <div class="world-copy"><span class="world-label">FANTASY MYSTERY SERIES</span><h2>Prima Volta</h2><p>Impossible crimes, ancient magic, dangerous relics and an investigator who would prefer the evidence to behave itself.</p><span class="enter">Enter Prima Volta</span></div>
+      <div class="world-copy"><span class="world-label">FUNNY FANTASY · AGES 8 TO 11</span><h2>Kelp Redder</h2><p>Magic, technology, goblins, Mugwaps, friendship and a remarkable number of terrible ideas.</p><span class="enter">Enter Kelp Redder</span></div>
     </a>
 
     <a class="world-card world-tara video-playing" href="tara-volta.html">
@@ -125,7 +117,15 @@ body.home-page .world-tara::before{display:none}
       <video class="tara-intro-video" data-tara-intro muted playsinline preload="auto" aria-hidden="true">
         <source src="landing-tara-intro.mp4" type="video/mp4">
       </video>
-      <div class="world-copy"><span class="world-label">FANTASY ADVENTURE SERIES</span><h2>Tara Volta</h2><p>A school built in an old tram works, dangerous magic and choices that cannot be taken back.</p><span class="enter">Enter Tara Volta</span></div>
+      <div class="world-copy"><span class="world-label">FANTASY ADVENTURE · AGES 12 TO 15</span><h2>Tara Volta</h2><p>A school built in an old tram works, dangerous magic and choices that cannot be taken back.</p><span class="enter">Enter Tara Volta</span></div>
+    </a>
+
+    <a class="world-card world-prima video-playing" href="prima-volta.html">
+      <img class="world-art" src="landing-prima-video-final.webp?v=3" alt="Prima Volta surrounded by purple magic">
+      <video class="prima-intro-video" data-prima-intro muted playsinline preload="auto" aria-hidden="true">
+        <source src="landing-prima-intro.mp4?v=4" type="video/mp4">
+      </video>
+      <div class="world-copy"><span class="world-label">FANTASY MYSTERY · AGES 16 AND UP</span><h2>Prima Volta</h2><p>Impossible crimes, ancient magic, dangerous relics and an investigator who would prefer the evidence to behave itself.</p><span class="enter">Enter Prima Volta</span></div>
     </a>
   </section>
 
@@ -191,7 +191,7 @@ body.home-page .world-tara::before{display:none}
     </nav>
   </section>
 </main>
-<footer style="flex-wrap:wrap"><span>© 2026 L. Fenra</span><div class="footer-links"><a href="index.html">Home</a><a href="kelp-redder.html">Kelp Redder</a><a href="prima-volta.html">Prima Volta</a><a href="tara-volta.html">Tara Volta</a><a href="fenraverse.html">Fenraverse</a><a href="#series">Books</a><a href="#about">About</a><a href="#contact">Contact</a></div></footer>
+<footer style="flex-wrap:wrap"><span>© 2026 L. Fenra</span><div class="footer-links"><a href="index.html">Home</a><a href="kelp-redder.html">Kelp Redder</a><a href="tara-volta.html">Tara Volta</a><a href="prima-volta.html">Prima Volta</a><a href="fenraverse.html">Fenraverse</a><a href="#series">Books</a><a href="#about">About</a><a href="#contact">Contact</a></div></footer>
 <script>
 /* Start the three intro films so they all finish at the same moment. */
 (function(){const list=[];let started=false;

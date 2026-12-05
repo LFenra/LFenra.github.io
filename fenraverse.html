@@ -288,7 +288,7 @@ a.fv-arch:focus-visible{outline:3px solid #f6d986;outline-offset:4px}
 <header class="site-header" data-mobile-menu>
   <a class="brand" href="index.html" aria-label="L. Fenra home"><img class="brand-logo" src="site-logo.webp" alt="L. Fenra"></a>
   <button class="menu-toggle" type="button" aria-label="Open menu" aria-expanded="false"><span></span><span></span><span></span></button>
-  <nav class="site-nav" aria-label="Main navigation"><a href="index.html">Home</a><a href="kelp-redder.html">Kelp Redder</a><a href="prima-volta.html">Prima Volta</a><a href="tara-volta.html">Tara Volta</a><a class="current" href="fenraverse.html">Fenraverse</a><a href="index.html#about">About</a><a href="index.html#contact">Contact</a></nav>
+  <nav class="site-nav" aria-label="Main navigation"><a href="index.html">Home</a><a href="kelp-redder.html">Kelp Redder</a><a href="tara-volta.html">Tara Volta</a><a href="prima-volta.html">Prima Volta</a><a class="current" href="fenraverse.html">Fenraverse</a><a href="index.html#about">About</a><a href="index.html#contact">Contact</a></nav>
 </header>
 <main>
 
@@ -632,7 +632,7 @@ a.fv-arch:focus-visible{outline:3px solid #f6d986;outline-offset:4px}
   </div>
 </div>
 
-<footer><span>&copy; 2026 L. Fenra</span><div class="footer-links"><a href="index.html">Home</a><a href="kelp-redder.html">Kelp Redder</a><a href="prima-volta.html">Prima Volta</a><a href="tara-volta.html">Tara Volta</a><a href="fenraverse.html">Fenraverse</a><a href="index.html#about">About</a><a href="index.html#contact">Contact</a></div></footer>
+<footer><span>&copy; 2026 L. Fenra</span><div class="footer-links"><a href="index.html">Home</a><a href="kelp-redder.html">Kelp Redder</a><a href="tara-volta.html">Tara Volta</a><a href="prima-volta.html">Prima Volta</a><a href="fenraverse.html">Fenraverse</a><a href="index.html#about">About</a><a href="index.html#contact">Contact</a></div></footer>
 
 <script>
 (function(){const header=document.querySelector('[data-mobile-menu]');if(!header)return;const button=header.querySelector('.menu-toggle'),nav=header.querySelector('.site-nav');button.addEventListener('click',()=>{const open=header.classList.toggle('menu-open');button.setAttribute('aria-expanded',open?'true':'false')});nav.querySelectorAll('a').forEach(a=>a.addEventListener('click',()=>{header.classList.remove('menu-open');button.setAttribute('aria-expanded','false')}));document.addEventListener('click',e=>{if(!header.contains(e.target)){header.classList.remove('menu-open');button.setAttribute('aria-expanded','false')}})})();

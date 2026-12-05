@@ -21,3 +21,8 @@
 @media(max-width:1100px){.merin-team{grid-template-columns:repeat(2,minmax(0,1fr))}.merin-books{grid-template-columns:repeat(2,minmax(0,1fr)) !important}}
 @media(max-width:720px){.merin-team,.merin-books{grid-template-columns:1fr !important}.merin-hero{min-height:380px !important;align-items:flex-end}}
 .merin-page .book-number{color:#7fd6d0}
+
+.merin-hero{display:flex !important;align-items:center;gap:2rem}
+.merin-hero .prima-hero-copy{flex:1 1 50%}
+.merin-hero-video{flex:0 1 44%;width:44%;aspect-ratio:840/628;object-fit:cover;border-radius:14px;border:1px solid rgba(150,220,220,.25);background:#000;position:relative;z-index:1;margin:2rem clamp(1rem,4vw,3rem) 2rem 0}
+@media(max-width:900px){.merin-hero{flex-direction:column-reverse;align-items:stretch}.merin-hero-video{width:auto;flex-basis:auto;margin:1rem 1rem 0}}
